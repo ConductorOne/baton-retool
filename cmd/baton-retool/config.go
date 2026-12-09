@@ -9,6 +9,7 @@ var (
 		"connection-string",
 		field.WithRequired(true),
 		field.WithDescription("The connection string for connecting to retool database"),
+		field.WithIsSecret(true),
 	)
 	SkipPages = field.BoolField(
 		"skip-pages",
