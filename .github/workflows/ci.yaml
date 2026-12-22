@@ -103,7 +103,7 @@ jobs:
           } >> "$GITHUB_ENV"
 
       - name: Download Baton
-        uses: ConductorOne/github-workflows/actions/get-baton@v2
+        uses: ConductorOne/github-workflows/actions/get-baton@v4
 
       - name: Run sync
         run: ./baton-retool
